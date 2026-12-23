@@ -1,5 +1,5 @@
 context:
-  version: "2.40.0"
+  version: "2.41.0"
 
 package:
   name: pitchfork
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/jdx/pitchfork/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 180a8e0bef59cc1ad4b8748f9f42abe7cc6e2afae84d5a00fe9b14ef4df89453
+    sha256: a4644ac05a91b035b3414950118b071329cd6a41649033afd65a36f15391021b
 
 build:
   number: 0
